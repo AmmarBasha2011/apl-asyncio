@@ -1,0 +1,16 @@
+{
+  "name": "asyncio",
+  "version": "1.0.0",
+  "title": "مكتبة asyncio للغة APL",
+  "description": "كلمات عربية إضافية للغة APL (asyncio).",
+  "entry": "asyncio_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "asyncio"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-asyncio"
+}

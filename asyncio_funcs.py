@@ -176,5 +176,5 @@ ASYNCIO_HELP = [
 ]
 
 IMPORT_NAME = "asyncio"
-IMPORT_CHECK = "asyncio\."
+IMPORT_CHECK = r"asyncio\."
 IMPORT_STATEMENT = "import asyncio"

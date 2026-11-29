@@ -5,7 +5,6 @@ Full asyncio wrapper with Arabic keywords
 
 ASYNCIO_FUNCS = {
     # الدوال الأساسية
-    "غير_متزامن": "asyncio",
     "أنشئ_مهمة": "asyncio.create_task",
     "شغل_تزامن": "asyncio.run",
     "انتظر": "asyncio.wait",

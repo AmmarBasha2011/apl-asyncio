@@ -134,9 +134,9 @@ ASYNCIO_FUNCS = {
     # التعامل مع الأخطاء
     "استثناء_تزامن": "Exception",
     "ألقى_استثناء": "raise",
-    "حاول": "try",
+    "حاول_تزامن": "try",
     "إلا": "except",
-    "أخيرا": "finally",
+    "أخيرا_تزامن": "finally",
     "ضمني_تزامن": "async with",
     "ألغى_مهمة": "asyncio.Task.cancel",
 }
